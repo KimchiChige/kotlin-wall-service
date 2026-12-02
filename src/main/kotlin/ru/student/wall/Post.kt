@@ -38,5 +38,6 @@ data class Post(
     val isPinned: Boolean = false,
     val markedAsAds: Boolean = false,
     val isFavorite: Boolean = false,
-    val donutIsDonut: Boolean = false
+    val donutIsDonut: Boolean = false,
+    val attachments: Array<Attachment> = emptyArray()
 )
