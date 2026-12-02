@@ -21,6 +21,8 @@ object WallService {
         return false
     }
 
+    fun getById(id: Int): Post? = posts.find { it.id == id }
+
     fun clear() {
         posts = emptyArray()
         lastId = 0

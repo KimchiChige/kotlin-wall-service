@@ -17,4 +17,4 @@ jobs:
           distribution: temurin
           java-version: '17'
       - name: Запустить тесты
-        run: ./gradlew test
+        run: bash ./gradlew clean test
